@@ -5,8 +5,7 @@ import {
   Mail, 
   MapPin, 
   Clock, 
-  MessageSquare, 
-  Send, 
+  Send,
   CheckCircle, 
   AlertCircle, 
   Building2, 
@@ -132,17 +131,6 @@ export default function Contact() {
         setIsSubmitted(true);
       }
     }, 850);
-  };
-
-  const handleWhatsAppRedirect = () => {
-    const text = encodeURIComponent(
-      `Hello VRL Wires and Cables team, my name is ${formData.name || 'a contractor'}.\n` +
-      `Phone: ${formData.phone || 'N/A'}\n` +
-      `Project Type: ${formData.projectType}\n` +
-      `Subject: ${formData.subject || 'General Enquiry'}\n` +
-      `Message: ${formData.message || 'Please provide quotation.'}`
-    );
-    window.open(`https://wa.me/${COMPANY_INFO.whatsapp}?text=${text}`, '_blank');
   };
 
   return (
@@ -299,18 +287,6 @@ export default function Contact() {
                 </div>
               </div>
 
-              {/* Instant WhatsApp Help Button */}
-              <div className="mt-6 pt-4 border-t border-gray-100">
-                <a
-                  href={`https://wa.me/${COMPANY_INFO.whatsapp}?text=Hello%20VRL%20Wires%20and%20Cables,%20I%20have%20an%20urgent%20material%20enquiry.`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-full bg-[#FF8E01] hover:bg-[#e57e00] text-white py-3 px-4 rounded-xl font-bold text-sm flex items-center justify-center gap-2 shadow-sm transition-all hover:scale-[1.02]"
-                >
-                  <MessageSquare className="w-5 h-5" />
-                  Chat on WhatsApp for Fast Quote
-                </a>
-              </div>
             </div>
 
             {/* Quick Contractor Assurance */}
@@ -348,7 +324,6 @@ export default function Contact() {
                       projectType: 'Commercial / Contractor'
                     });
                   }}
-                  onWhatsAppRedirect={handleWhatsAppRedirect}
                 />
               ) : (
                 <form onSubmit={handleSubmit} noValidate className="space-y-4">
@@ -531,14 +506,6 @@ export default function Contact() {
                         </>
                       )}
                     </button>
-                    <button
-                      type="button"
-                      onClick={handleWhatsAppRedirect}
-                      className="bg-[#FF8E01] hover:bg-[#e57e00] text-white py-3.5 px-6 rounded-xl font-bold text-sm transition-all flex items-center justify-center gap-2 shadow-md cursor-pointer active:scale-98 hover:scale-[1.02]"
-                    >
-                      <MessageSquare className="w-4 h-4" />
-                      <span>Forward to WhatsApp</span>
-                    </button>
                   </div>
 
                 </form>
@@ -644,7 +611,7 @@ export default function Contact() {
             <div className="bg-white p-6 rounded-xl border border-gray-200 shadow-xs">
               <h4 className="font-bold text-[#142B45] text-base mb-2">Can we upload our project BOQ (Bill of Quantities)?</h4>
               <p className="text-gray-600 text-xs sm:text-sm leading-relaxed">
-                Certainly. You can submit your requirements in the form above, or email your Excel/PDF spreadsheet directly to <strong>{COMPANY_INFO.email}</strong> or send it via WhatsApp.
+                Certainly. You can submit your requirements in the form above, or email your Excel/PDF spreadsheet directly to <strong>{COMPANY_INFO.email}</strong>.
               </p>
             </div>
 

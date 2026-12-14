@@ -50,14 +50,6 @@ export default function Navbar() {
             <span className="bg-[#FF8E01]/20 text-[#FF8E01] px-2.5 py-0.5 rounded text-[11px] font-semibold border border-[#FF8E01]/30">
               ISO 9001:2015 & BIS Certified
             </span>
-            <a 
-              href={`https://wa.me/${COMPANY_INFO.whatsapp}?text=Hello%20VRL%20Wires%20and%20Cables,%20I%20want%20to%20enquire%20about%20your%20products.`} 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="text-[#25D366] hover:underline font-semibold flex items-center gap-1"
-            >
-              WhatsApp Us
-            </a>
           </div>
         </div>
       </div>

@@ -10,7 +10,7 @@ import {
   FileText,
   PhoneCall
 } from 'lucide-react';
-import { PVC_PIPE_PRODUCTS, COMPANY_INFO } from '../data/content';
+import { PVC_PIPE_PRODUCTS } from '../data/content';
 import ProductCard from '../components/ProductCard';
 
 export default function PvcPipes() {
@@ -156,14 +156,6 @@ export default function PvcPipes() {
             >
               Get Pipe Quote
             </Link>
-            <a
-              href={`https://wa.me/${COMPANY_INFO.whatsapp}?text=Hello%20VRL%20Wires%20and%20Cables,%20I%20need%20a%20quote%20for%20PVC/UPVC/CPVC%20pipes.`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="bg-white/10 hover:bg-white/20 text-white px-6 py-3 rounded-lg text-sm font-bold transition-colors border border-white/20"
-            >
-              WhatsApp Price List
-            </a>
           </div>
         </div>
       </section>

@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Check, Mail, MessageSquare, ArrowRight } from 'lucide-react';
+import { Check, Mail, ArrowRight } from 'lucide-react';
 
 /**
  * Premium Email Sending Animation Component
@@ -27,7 +27,6 @@ import { Check, Mail, MessageSquare, ArrowRight } from 'lucide-react';
 export default function EmailSendingSuccess({
   formData = {},
   onReset,
-  onWhatsAppRedirect
 }) {
   // 'opening' -> 'revealing' -> 'plane' -> 'flying' -> 'success'
   const [stage, setStage] = useState('opening');
@@ -350,15 +349,6 @@ export default function EmailSendingSuccess({
             </button>
           )}
 
-          {onWhatsAppRedirect && (
-            <button
-              onClick={onWhatsAppRedirect}
-              className="bg-[#FF8E01] hover:bg-[#e57e00] text-white text-xs font-bold px-4 py-2 rounded-lg flex items-center gap-1.5 transition-colors cursor-pointer"
-            >
-              <MessageSquare className="w-3.5 h-3.5" />
-              <span>Forward via WhatsApp</span>
-            </button>
-          )}
         </div>
       </div>
 
