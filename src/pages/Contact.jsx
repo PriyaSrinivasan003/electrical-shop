@@ -1,4 +1,6 @@
 import React, { useState, useEffect } from 'react';
+import Seo from '../components/Seo';
+import FaqSection from '../components/FaqSection';
 import { useLocation, Link } from 'react-router-dom';
 import { 
   Phone, 
@@ -135,6 +137,7 @@ export default function Contact() {
 
   return (
     <div className="flex flex-col w-full bg-[#F5F7FA]">
+      <Seo path="/contact" />
       
       {/* 1. INDUSTRIAL CONTACT HERO BANNER WITH CENTERED TITLE & BREADCRUMB */}
       <section className="relative w-full bg-[#0d1e31] overflow-hidden min-h-[260px] sm:min-h-[320px] md:min-h-[380px] flex items-center justify-center">
@@ -636,6 +639,7 @@ export default function Contact() {
         </div>
       </section>
 
+      <FaqSection topic="contact" />
     </div>
   );
 }

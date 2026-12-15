@@ -1,4 +1,6 @@
 import React from 'react';
+import Seo from '../components/Seo';
+import FaqSection from '../components/FaqSection';
 import { Link } from 'react-router-dom';
 import { 
   ArrowRight, 
@@ -49,6 +51,7 @@ export default function Home() {
 
   return (
     <div className="flex flex-col w-full bg-[#F5F7FA]">
+      <Seo path="/" />
       
       {/* 1. HERO SECTION */}
       <section className="relative min-h-[660px] lg:min-h-[780px] flex items-center bg-[#142B45] text-white overflow-hidden">
@@ -463,6 +466,7 @@ export default function Home() {
       {/* 8. CONTINUOUS WIRE MAN WALKING ANIMATION (BOTTOM OVERLAY, ZERO INTERFERENCE) */}
       <WireManAnimation />
 
+      <FaqSection topic="home" />
     </div>
   );
 }

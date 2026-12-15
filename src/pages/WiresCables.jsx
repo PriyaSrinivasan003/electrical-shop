@@ -1,4 +1,6 @@
 import React, { useState } from 'react';
+import Seo from '../components/Seo';
+import FaqSection from '../components/FaqSection';
 import { Link } from 'react-router-dom';
 import { 
   Zap, 
@@ -31,6 +33,7 @@ export default function WiresCables() {
 
   return (
     <div className="flex flex-col w-full bg-[#F5F7FA]">
+      <Seo path="/wires-cables" />
       
       {/* 1. HERO BANNER WITH GLOWING FIBER OPTIC / WIRE NETWORK BACKGROUND */}
       <section className="bg-[#080d14] text-white py-20 lg:py-28 relative overflow-hidden">
@@ -165,6 +168,7 @@ export default function WiresCables() {
         </div>
       </section>
 
+      <FaqSection topic="wires" />
     </div>
   );
 }

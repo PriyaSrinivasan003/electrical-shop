@@ -1,4 +1,6 @@
 import React, { useState } from 'react';
+import Seo from '../components/Seo';
+import FaqSection from '../components/FaqSection';
 import { Link } from 'react-router-dom';
 import { 
   Droplets, 
@@ -31,6 +33,7 @@ export default function PvcPipes() {
 
   return (
     <div className="flex flex-col w-full bg-[#F5F7FA]">
+      <Seo path="/pvc-pipes" />
       
       {/* 1. HERO BANNER WITH BRANDED PIPES & CONSTRUCTION SITE BACKGROUND */}
       <section className="relative text-white py-20 lg:py-28 overflow-hidden bg-[#142B45]">
@@ -160,6 +163,7 @@ export default function PvcPipes() {
         </div>
       </section>
 
+      <FaqSection topic="pvc" />
     </div>
   );
 }

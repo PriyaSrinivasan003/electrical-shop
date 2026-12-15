@@ -1,4 +1,6 @@
 import React from 'react';
+import Seo from '../components/Seo';
+import FaqSection from '../components/FaqSection';
 import { Link } from 'react-router-dom';
 import { 
   Building2, 
@@ -46,6 +48,7 @@ export default function About() {
 
   return (
     <div className="flex flex-col w-full bg-[#F5F7FA]">
+      <Seo path="/about" />
       
       {/* 1. HERO BANNER */}
       <section className="bg-[#142B45] text-white py-20 relative overflow-hidden">
@@ -419,6 +422,7 @@ export default function About() {
         </div>
       </section>
 
+      <FaqSection topic="about" />
     </div>
   );
 }
