@@ -1,7 +1,7 @@
 export const COMPANY_INFO = {
   name: "VRL Wires and Cables",
   tagline: "Industrial Grade Electrical & Plumbing Solutions",
-  phone: "+91 94491 17729",
+  phone: "+91 88982 41100",
   altPhone: "+91 94491 17729",
   whatsapp: "+919449117729",
   email: "Info@polyhills.com",

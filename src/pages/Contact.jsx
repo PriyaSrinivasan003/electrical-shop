@@ -41,7 +41,7 @@ export default function Contact() {
     {
       id: 'corporate',
       name: 'Corporate Office',
-      phone: '+91 94491 17729',
+      phone: '+91 88982 41100',
       address: 'Road No.13, Door No.16, V Nagar, Rasipuram - 637408',
       mapLink: 'https://maps.app.goo.gl/ofYof5KxSPtiWbRs6',
       embedUrl: 'https://maps.google.com/maps?q=11.4620278,78.1939722&z=15&output=embed',
@@ -178,7 +178,7 @@ export default function Contact() {
             </div>
           </div>
 
-          <div className="flex items-center gap-3">
+          <div className="flex flex-wrap items-center justify-center gap-3">
             <Link 
               to="/" 
               className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg text-xs font-bold text-[#142B45] hover:text-[#FF8E01] bg-gray-100 hover:bg-gray-200 transition-colors"
@@ -206,8 +206,8 @@ export default function Contact() {
             
             {/* Connect with Our Offices Card */}
             <div className="bg-white rounded-2xl p-6 sm:p-7 border border-gray-200 shadow-sm">
-              <div className="flex items-center justify-between pb-4 mb-5 border-b border-gray-100">
-                <h3 className="text-xl font-black text-[#142B45] flex items-center gap-2">
+              <div className="flex flex-wrap items-center justify-between gap-2 pb-4 mb-5 border-b border-gray-100">
+                <h3 className="text-lg sm:text-xl font-black text-[#142B45] flex items-center gap-2">
                   <Building2 className="w-5 h-5 text-[#FF8E01]" />
                   Connect with Our Offices
                 </h3>
@@ -230,8 +230,8 @@ export default function Contact() {
                           : 'bg-white border-gray-200 hover:border-gray-300 hover:bg-gray-50/60'
                       }`}
                     >
-                      <div className="flex items-start justify-between gap-2 mb-2">
-                        <div className="flex items-center gap-2">
+                      <div className="flex flex-wrap items-start justify-between gap-x-2 gap-y-1 mb-2">
+                        <div className="flex flex-wrap items-center gap-2">
                           <h4 className="font-bold text-sm sm:text-base text-[#142B45]">
                             {office.name}
                           </h4>
@@ -276,7 +276,7 @@ export default function Contact() {
                 <div className="flex items-center gap-2">
                   <Mail className="w-4 h-4 text-[#FF8E01] shrink-0" />
                   <span className="font-semibold text-gray-500">Email:</span>
-                  <a href={`mailto:${COMPANY_INFO.email}`} className="font-bold text-[#142B45] hover:text-[#FF8E01]">
+                  <a href={`mailto:${COMPANY_INFO.email}`} className="font-bold text-[#142B45] hover:text-[#FF8E01] break-all">
                     {COMPANY_INFO.email}
                   </a>
                 </div>
@@ -296,7 +296,7 @@ export default function Contact() {
                 BOQ Upload & Estimation
               </div>
               <p className="text-xs text-gray-300 leading-relaxed">
-                Have a large bill of quantities? Email your Excel or PDF sheet to <strong>{COMPANY_INFO.email}</strong> for line-item quotation within 4 hours.
+                Have a large bill of quantities? Email your Excel or PDF sheet to <strong className="break-all">{COMPANY_INFO.email}</strong> for line-item quotation within 4 hours.
               </p>
             </div>
 

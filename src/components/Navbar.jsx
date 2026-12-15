@@ -31,14 +31,14 @@ export default function Navbar() {
       {/* Top Corporate Bar */}
       <div className="bg-[#142B45] text-gray-200 text-xs py-2 px-4 border-b border-blue-950/40">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
-          <div className="flex items-center gap-6 flex-wrap justify-center">
+          <div className="flex items-center gap-x-6 gap-y-1 flex-wrap justify-center">
             <span className="flex items-center gap-1.5 hover:text-[#FF8E01] transition-colors">
               <Phone className="w-3.5 h-3.5 text-[#FF8E01]" />
-              <a href={`tel:${COMPANY_INFO.phone}`}>{COMPANY_INFO.phone}</a>
+              <a href={`tel:${COMPANY_INFO.phone}`} className="whitespace-nowrap">{COMPANY_INFO.phone}</a>
             </span>
             <span className="flex items-center gap-1.5 hover:text-[#FF8E01] transition-colors">
               <Mail className="w-3.5 h-3.5 text-[#FF8E01]" />
-              <a href={`mailto:${COMPANY_INFO.email}`}>{COMPANY_INFO.email}</a>
+              <a href={`mailto:${COMPANY_INFO.email}`} className="break-all">{COMPANY_INFO.email}</a>
             </span>
             <span className="hidden md:flex items-center gap-1.5 text-gray-300">
               <Clock className="w-3.5 h-3.5 text-[#FF8E01]" />
@@ -57,7 +57,7 @@ export default function Navbar() {
       {/* Main Navigation Bar (Logo on the Left, Nav Titles in Center/Right) */}
       <div className="bg-white border-b border-gray-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex justify-between items-center h-22">
+          <div className="flex justify-between items-center h-20">
             
             {/* Logo Left-Aligned */}
             <div className="flex items-center">
