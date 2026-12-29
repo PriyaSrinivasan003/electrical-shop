@@ -13,34 +13,11 @@ export const OFFICES = [
     id: 'corporate',
     name: 'VRL Wires and Cables - Corporate Office (HQ)',
     phone: '+91 88982 41100',
-    street: 'Road No.13, Door No.16, V Nagar',
-    city: 'Rasipuram',
-    postalCode: '637408',
-    lat: 11.4620278,
-    lng: 78.1939722,
-    map: 'https://maps.app.goo.gl/ofYof5KxSPtiWbRs6',
-  },
-  {
-    id: 'erode',
-    name: 'VRL Wires and Cables - Erode Branch',
-    phone: '+91 94491 17729',
-    street: '#15/1, Pumping Station Road, 5th Cross, Thirunagar Colony, Near VOC Park back side',
-    city: 'Erode',
-    postalCode: '638003',
-    lat: 11.353756,
-    lng: 77.7212448,
-    map: 'https://maps.app.goo.gl/NT7BEycuG3oeYqcg6',
-  },
-  {
-    id: 'salem',
-    name: 'VRL Wires and Cables - Salem Branch',
-    phone: '+91 94491 17729',
-    street: '#211, Ground Floor, Suramangalam Road, Pallapatti',
-    city: 'Salem',
-    postalCode: '636009',
-    lat: 11.6588889,
-    lng: 78.1380278,
-    map: 'https://maps.app.goo.gl/sJ6bXo1zorVHn69h9',
+    street: 'A-5/4, 2nd Floor, Jhilmil Industrial Area',
+    city: 'Delhi',
+    region: 'Delhi',
+    postalCode: '110095',
+    map: 'https://www.google.com/maps/search/?api=1&query=A-5%2F4%2C%20Jhilmil%20Industrial%20Area%2C%20Delhi%20110095',
   },
 ];
 
@@ -54,7 +31,7 @@ export const FAQS = {
     },
     {
       q: 'Where is VRL Wires and Cables located?',
-      a: `The corporate office is at ${COMPANY_INFO.address}, Tamil Nadu, with branches in Erode and Salem.`,
+      a: `The corporate office is at ${COMPANY_INFO.address}.`,
     },
     {
       q: 'Are your products BIS and ISO certified?',
@@ -120,19 +97,15 @@ export const FAQS = {
       q: 'How do I contact the head office?',
       a: `Call ${COMPANY_INFO.phone} or email ${COMPANY_INFO.email}. The head office is at ${COMPANY_INFO.address}.`,
     },
-    {
-      q: 'Which branches do you have?',
-      a: 'Besides the Rasipuram head office, there are branches in Erode (Thirunagar Colony, near VOC Park) and Salem (Suramangalam Road, Pallapatti).',
-    },
   ],
 };
 
 export const PAGES = {
   '/': {
     key: 'home',
-    title: 'VRL Wires and Cables | PVC Pipes, Copper Wires & Cables Manufacturer in Rasipuram, Tamil Nadu',
+    title: 'VRL Wires and Cables | PVC Pipes, Copper Wires & Cables Manufacturer in Delhi & Tamil Nadu',
     description:
-      'BIS & ISO certified manufacturer of FR-LSH copper wires, PVC electrical conduits, UPVC & CPVC plumbing pipes and fittings. Corporate office in Rasipuram with branches in Erode and Salem.',
+      'BIS & ISO certified manufacturer of FR-LSH copper wires, PVC electrical conduits, UPVC & CPVC plumbing pipes and fittings. Corporate office in Delhi.',
     summary:
       'VRL Wires and Cables is a Tamil Nadu based manufacturer and distributor of FR and FR-LSH copper house wiring cables, rigid PVC electrical conduit, UPVC/CPVC plumbing pipes, SWR drainage pipes and fittings.',
   },
@@ -158,9 +131,9 @@ export const PAGES = {
   },
   '/contact': {
     key: 'contact',
-    title: 'Contact VRL Wires and Cables | Rasipuram, Erode & Salem Offices',
-    description: `Request a quote or visit our offices in Rasipuram (HQ), Erode and Salem. Call ${COMPANY_INFO.phone} or email ${COMPANY_INFO.email}. Mon-Sat 10 AM - 8 PM.`,
-    summary: 'Contact details, office addresses, map links and enquiry form.',
+    title: 'Contact VRL Wires and Cables | Delhi Office',
+    description: `Request a quote or visit our corporate office in Delhi. Call ${COMPANY_INFO.phone} or email ${COMPANY_INFO.email}. Mon-Sat 10 AM - 8 PM.`,
+    summary: 'Contact details, office address, map link and enquiry form.',
   },
 };
 
@@ -222,11 +195,11 @@ export const localBusinessesLd = () =>
       '@type': 'PostalAddress',
       streetAddress: o.street,
       addressLocality: o.city,
-      addressRegion: 'Tamil Nadu',
+      addressRegion: o.region,
       postalCode: o.postalCode,
       addressCountry: 'IN',
     },
-    geo: { '@type': 'GeoCoordinates', latitude: o.lat, longitude: o.lng },
+    ...(o.lat && { geo: { '@type': 'GeoCoordinates', latitude: o.lat, longitude: o.lng } }),
     openingHoursSpecification: {
       '@type': 'OpeningHoursSpecification',
       dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],

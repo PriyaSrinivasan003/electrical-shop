@@ -44,28 +44,10 @@ export default function Contact() {
       id: 'corporate',
       name: 'Corporate Office',
       phone: '+91 88982 41100',
-      address: 'Road No.13, Door No.16, V Nagar, Rasipuram - 637408',
-      mapLink: 'https://maps.app.goo.gl/ofYof5KxSPtiWbRs6',
-      embedUrl: 'https://maps.google.com/maps?q=11.4620278,78.1939722&z=15&output=embed',
+      address: 'A-5/4, 2nd Floor, Jhilmil Industrial Area, Delhi - 110095',
+      mapLink: 'https://www.google.com/maps/search/?api=1&query=A-5%2F4%2C%20Jhilmil%20Industrial%20Area%2C%20Delhi%20110095',
+      embedUrl: 'https://maps.google.com/maps?q=A-5%2F4%2C%20Jhilmil%20Industrial%20Area%2C%20Delhi%20110095&z=15&output=embed',
       isHQ: true
-    },
-    {
-      id: 'erode',
-      name: 'Erode Branch',
-      phone: '+91 94491 17729',
-      address: '#15/1, Pumping Station Road, 5th Cross, Thirunagar Colony, Near VOC Park back side, Erode - 638003',
-      mapLink: 'https://maps.app.goo.gl/NT7BEycuG3oeYqcg6',
-      embedUrl: 'https://maps.google.com/maps?q=11.353756,77.7212448&z=15&output=embed',
-      isHQ: false
-    },
-    {
-      id: 'salem',
-      name: 'Salem Branch',
-      phone: '+91 94491 17729',
-      address: '#211, Ground Floor, Suramangalam Road, Pallapatti, Salem - 636009',
-      mapLink: 'https://maps.app.goo.gl/sJ6bXo1zorVHn69h9',
-      embedUrl: 'https://maps.google.com/maps?q=11.6588889,78.1380278&z=15&output=embed',
-      isHQ: false
     }
   ];
 
@@ -212,11 +194,8 @@ export default function Contact() {
               <div className="flex flex-wrap items-center justify-between gap-2 pb-4 mb-5 border-b border-gray-100">
                 <h3 className="text-lg sm:text-xl font-black text-[#142B45] flex items-center gap-2">
                   <Building2 className="w-5 h-5 text-[#FF8E01]" />
-                  Connect with Our Offices
+                  Connect with Our Office
                 </h3>
-                <span className="text-xs bg-[#FF8E01]/10 text-[#FF8E01] font-bold px-2.5 py-0.5 rounded-full">
-                  3 Locations
-                </span>
               </div>
 
               {/* Office Branch List */}
@@ -538,24 +517,6 @@ export default function Contact() {
                     {currentOffice.address}
                   </p>
                   
-                  {/* Branch Switch Tabs */}
-                  <div className="flex flex-wrap items-center justify-center gap-2 mt-4">
-                    {offices.map((off) => (
-                      <button
-                        key={off.id}
-                        type="button"
-                        onClick={() => setSelectedBranch(off.id)}
-                        className={`text-xs px-3.5 py-1.5 rounded-full font-bold transition-all cursor-pointer ${
-                          selectedBranch === off.id
-                            ? 'bg-[#142B45] text-white shadow-sm'
-                            : 'bg-gray-100 text-gray-600 hover:bg-gray-200'
-                        }`}
-                      >
-                        {off.name}
-                      </button>
-                    ))}
-                  </div>
-
                   <div className="mt-3">
                     <a 
                       href={currentOffice.mapLink} 

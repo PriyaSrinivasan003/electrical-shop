@@ -60,7 +60,7 @@ const llms = `# ${COMPANY_INFO.name}
 
 - Established: ${COMPANY_INFO.yearEstablished}
 - Certifications: ${COMPANY_INFO.certifications.join(', ')}
-- Head office: ${COMPANY_INFO.address}, Tamil Nadu, India (branches: Erode, Salem)
+- Head office: ${COMPANY_INFO.address}, India
 - Phone: ${COMPANY_INFO.phone} | Email: ${COMPANY_INFO.email}
 - Hours: ${COMPANY_INFO.workingHours}
 
